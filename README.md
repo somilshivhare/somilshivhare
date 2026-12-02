@@ -87,7 +87,7 @@ An AI-powered clinical intake platform that transforms patient conversations int
 
 ### 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=somilshivhare&show_icons=true&theme=tokyonight)
+![GitHub Stats]([![GitHub Streak](https://streak-stats.demolab.com?user=somilshivhare)](https://git.io/streak-stats)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=somilshivhare&layout=compact&theme=tokyonight)
 
