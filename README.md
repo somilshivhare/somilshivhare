@@ -76,7 +76,7 @@ An AI-powered clinical intake platform that transforms patient conversations int
 
 ### 🏅 Achievements & Certifications
 
-- Solved 350+ DSA and coding problems.
+- Solved 450+ DSA and coding problems.
 - Completed GeeksforGeeks GFG 160 Challenge.
 - Secured 3rd position in a 24-hour Web Development Hackathon.
 - Oracle Data Platform 2025 Certified Foundations Associate.
