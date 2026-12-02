@@ -9,7 +9,7 @@ I enjoy turning complex problems into practical solutions, exploring AI engineer
 - 🔭 Currently building AI-powered applications and scalable backend systems.
 - 🤖 Exploring LLMs, LangGraph.js, RAG pipelines, and AI agent architectures.
 - 💻 Strong interest in Full Stack Development, Backend Engineering, and DSA.
-- 🧠 Solved **350+ DSA and coding problems** across LeetCode, GeeksforGeeks, and Codeforces.
+- 🧠 Solved **450+ DSA and coding problems** across LeetCode, GeeksforGeeks, and Codeforces.
 - 🏆 3rd Place – 24-Hour Web Development Hackathon.
 - 🌱 Always learning, building, and improving.
 
@@ -74,6 +74,20 @@ An AI-powered clinical intake platform that transforms patient conversations int
 
 ---
 
+### 👨‍💻 Coding Profiles
+
+<p align="center">
+  <a href="https://codolio.com/profile/commit_Echo">
+    <img src="https://img.shields.io/badge/Codolio-View%20My%20Profile-7B61FF?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codolio Profile"/>
+  </a>
+</p>
+
+<p align="center">
+  <b>450+ DSA Problems Solved</b> | <b>GFG 160 Challenge Completed</b>
+</p>
+
+---
+
 ### 🏅 Achievements & Certifications
 
 - Solved 450+ DSA and coding problems.
@@ -85,18 +99,36 @@ An AI-powered clinical intake platform that transforms patient conversations int
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Analytics
 
-![GitHub Stats]([![GitHub Streak](https://streak-stats.demolab.com?user=somilshivhare)](https://git.io/streak-stats)
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=somilshivhare&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Somil's GitHub Stats"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=somilshivhare&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=somilshivhare&layout=compact&theme=tokyonight)
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=somilshivhare&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
 
 ---
 
 ### 🤝 Let's Connect
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/somil-shivhare/)
-- 💻 [GitHub](https://github.com/somilshivhare)
-- 📧 [Email](mailto:somilshivhare2099@gmail.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/somil-shivhare/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/somilshivhare">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://codolio.com/profile/commit_Echo">
+    <img src="https://img.shields.io/badge/Codolio-Profile-7B61FF?style=for-the-badge" alt="Codolio"/>
+  </a>
+  <a href="mailto:somilshivhare2099@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
-**"Building things, solving problems, and learning something new every day."** 🚀
+<p align="center">
+  **"Building things, solving problems, and learning something new every day."** 🚀
+</p>
