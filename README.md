@@ -10,7 +10,6 @@ I enjoy turning complex problems into practical solutions, exploring AI engineer
 - 🤖 Exploring LLMs, LangGraph.js, RAG pipelines, and AI agent architectures.
 - 💻 Strong interest in Full Stack Development, Backend Engineering, and DSA.
 - 🧠 Solved **450+ DSA and coding problems** across LeetCode, GeeksforGeeks, and Codeforces.
-- 🌍 Contributing to open-source projects like **jsPsych**.
 - 🏆 3rd Place – 24-Hour Web Development Hackathon.
 - 🌱 Always learning, building, and improving.
 
@@ -96,7 +95,7 @@ An AI-powered clinical intake platform that transforms patient conversations int
 - Fixed the issue where user-provided MIME types were overridden by internally detected values.
 - Added Jest regression tests to verify custom MIME type handling and fallback behavior.
 - Successfully validated the implementation with **470 passing tests across 38 test suites**.
-- Submitted **PR #3756**, which has been acknowledged and is currently awaiting maintainer review and merge.
+- Submitted **PR #3756**, acknowledged and currently awaiting maintainer review and merge.
 
 **Tech:** TypeScript, JavaScript, Jest, Git, GitHub
 
