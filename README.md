@@ -74,6 +74,31 @@ An AI-powered clinical intake platform that transforms patient conversations int
 
 ---
 
+🌍 Open Source Contributions
+
+jsPsych – JavaScript Library for Behavioral Experiments
+
+<a href="https://github.com/jspsych/jsPsych/pull/3756">
+  <img src="https://img.shields.io/badge/Pull%20Request-%233756-blue?style=for-the-badge&logo=github" alt="PR #3756"/>
+</a>
+<a href="https://github.com/jspsych/jsPsych/issues/3754">
+  <img src="https://img.shields.io/badge/Issue-%233754-purple?style=for-the-badge&logo=github" alt="Issue #3754"/>
+</a>
+
+Contributed a bug fix to the jsPsych open-source JavaScript library by correcting MIME type precedence in camera recorder initialization.
+
+Fixed the issue where user-provided MIME types were overridden by internally detected values.
+
+Added Jest regression tests to verify custom MIME type handling and fallback behavior.
+
+Successfully validated the implementation with 470 passing tests across 38 test suites.
+
+Submitted PR #3756, acknowledged and currently awaiting maintainer review and merge.
+
+Tech: TypeScript, JavaScript, Jest, Git, GitHub
+
+---
+
 ### 👨‍💻 Coding Profiles
 
 <p align="center">
